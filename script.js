@@ -1,89 +1,95 @@
 document.addEventListener('DOMContentLoaded', () => {
-    /* 1. Header Scroll Blur & Shadow Effect */
-    const header = document.getElementById('header');
-    const handleScroll = () => {
-        if (window.scrollY > 40) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    };
-    window.addEventListener('scroll', handleScroll);
-    handleScroll();
+  const header = document.getElementById('header');
+  const mobileToggle = document.getElementById('mobile-toggle');
+  const navLinks = document.getElementById('nav-links');
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const menuCards = document.querySelectorAll('.menu-card');
+  const emptyState = document.getElementById('empty-filter-state');
+  const sections = document.querySelectorAll('section[id]');
 
-    /* 2. Mobile Hamburger Menu Toggle & Backdrop */
-    const mobileToggle = document.getElementById('mobile-toggle');
-    const navLinks = document.getElementById('nav-links');
+  const updateHeader = () => {
+    if (!header) return;
+    header.classList.toggle('scrolled', window.scrollY > 32);
+  };
 
-    if (mobileToggle && navLinks) {
-        mobileToggle.addEventListener('click', (e) => {
-            e.stopPropagation();
-            mobileToggle.classList.toggle('active');
-            navLinks.classList.toggle('active');
-        });
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
 
-        // Close mobile menu when clicking a navigation link or outside
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileToggle.classList.remove('active');
-                navLinks.classList.remove('active');
-            });
-        });
+  const closeMenu = () => {
+    if (!mobileToggle || !navLinks) return;
+    mobileToggle.classList.remove('active');
+    navLinks.classList.remove('active');
+    mobileToggle.setAttribute('aria-expanded', 'false');
+  };
 
-        document.addEventListener('click', (e) => {
-            if (!navLinks.contains(e.target) && !mobileToggle.contains(e.target)) {
-                mobileToggle.classList.remove('active');
-                navLinks.classList.remove('active');
-            }
-        });
-    }
-
-    /* 3. Filterable Menu Category Tabs */
-    const tabBtns = document.querySelectorAll('.tab-btn');
-    const menuCards = document.querySelectorAll('.menu-card');
-
-    tabBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            // Update active button state
-            tabBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            const filterValue = btn.getAttribute('data-filter');
-
-            menuCards.forEach(card => {
-                const category = card.getAttribute('data-category');
-                if (filterValue === 'all' || category === filterValue) {
-                    card.style.display = 'flex';
-                    card.style.opacity = '0';
-                    card.style.transform = 'translateY(10px)';
-                    setTimeout(() => {
-                        card.style.transition = 'all 0.4s ease';
-                        card.style.opacity = '1';
-                        card.style.transform = 'translateY(0)';
-                    }, 50);
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
+  if (mobileToggle && navLinks) {
+    mobileToggle.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const isOpen = navLinks.classList.toggle('active');
+      mobileToggle.classList.toggle('active', isOpen);
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
     });
 
-    /* 4. Active Nav Link Scroll Highlight */
-    const sections = document.querySelectorAll('section[id]');
-    window.addEventListener('scroll', () => {
-        const scrollY = window.pageYOffset;
-        sections.forEach(current => {
-            const sectionHeight = current.offsetHeight;
-            const sectionTop = current.offsetTop - 140;
-            const sectionId = current.getAttribute('id');
-            const navItem = document.querySelector(`.nav-links a[href="#${sectionId}"]`);
-
-            if (navItem) {
-                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-                    document.querySelectorAll('.nav-links .nav-link').forEach(l => l.classList.remove('active'));
-                    navItem.classList.add('active');
-                }
-            }
-        });
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMenu);
     });
+
+    document.addEventListener('click', (event) => {
+      if (!navLinks.contains(event.target) && !mobileToggle.contains(event.target)) {
+        closeMenu();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closeMenu();
+      }
+    });
+  }
+
+  tabBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      tabBtns.forEach((item) => {
+        item.classList.remove('active');
+        item.setAttribute('aria-selected', 'false');
+      });
+
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      const filterValue = btn.getAttribute('data-filter');
+      let visibleCount = 0;
+
+      menuCards.forEach((card) => {
+        const match =
+          filterValue === 'all' || card.getAttribute('data-category') === filterValue;
+        card.hidden = !match;
+        if (match) visibleCount += 1;
+      });
+
+      if (emptyState) {
+        emptyState.hidden = visibleCount > 0;
+      }
+    });
+  });
+
+  const updateActiveNav = () => {
+    const scrollPos = window.scrollY + 140;
+    sections.forEach((section) => {
+      const top = section.offsetTop;
+      const bottom = top + section.offsetHeight;
+      const id = section.getAttribute('id');
+      const activeLink = document.querySelector(`.nav-links .nav-link[href="#${id}"]`);
+
+      if (activeLink && scrollPos >= top && scrollPos < bottom) {
+        document
+          .querySelectorAll('.nav-links .nav-link')
+          .forEach((link) => link.classList.remove('active'));
+        activeLink.classList.add('active');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  updateActiveNav();
 });

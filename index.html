@@ -1,93 +1,91 @@
 <!doctype html>
 <html lang="id">
   <head>
-    <!-- icon tab browser -->
-    <link rel="icon" type="image/png" href="img/LogoSkinCare.jpg" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CUSTOMIZE: Page Title -->
-    <title>Aura Glow Spa & Clinic | Organic Skincare & Facial Treatment</title>
+    <link rel="icon" type="image/jpeg" href="img/Logo.jpg" />
+    <title>Kalaia Atelier | Beauty Salon, Hair &amp; Skin Sanctuary</title>
 
-    <!-- CUSTOMIZE: Meta Description & Keywords -->
     <meta
       name="description"
-      content="Nikmati perawatan kulit wajah alami, facial detox, glowing skin treatment, dan konsultasi kecantikan profesional di Aura Glow Spa & Clinic."
+      content="Kalaia Atelier adalah salon kecantikan di Kemang, Jakarta Selatan yang menghadirkan perawatan wajah, rambut, dan tubuh dalam suasana privat."
     />
     <meta
       name="keywords"
-      content="skincare clinic, facial glowing, spa kulit wajah, perawatan muka, anti aging treatment, klinik kecantikan jakarta"
+      content="salon kecantikan jakarta, beauty salon kemang, facial treatment, hair spa, body ritual, perawatan kulit"
     />
-    <meta name="author" content="Aura Glow Spa & Clinic" />
+    <meta name="author" content="Kalaia Atelier" />
 
-    <!-- Open Graph / Social Media Meta -->
     <meta property="og:type" content="website" />
-    <!-- CUSTOMIZE: Site URL -->
-    <meta property="og:url" content="https://auraglow.id" />
+    <meta property="og:url" content="https://kalaiaatelier.id" />
     <meta
       property="og:title"
-      content="Aura Glow Spa & Clinic - Premium Skincare & Facial"
+      content="Kalaia Atelier | Beauty Salon, Hair &amp; Skin Sanctuary"
     />
     <meta
       property="og:description"
-      content="Kembalikan kilau alami kulit wajah Anda dengan produk organik dan perawatan profesional dari para estetikawan terbaik."
+      content="Perawatan wajah, rambut, dan tubuh dengan terapis berpengalaman serta ruang privat di Kemang, Jakarta Selatan."
     />
-    <!-- CUSTOMIZE: OG Image URL -->
     <meta property="og:image" content="img/About.jpg" />
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
-    <!-- External Custom Stylesheet -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- ==========================================================================
-       1. HEADER / NAVBAR
-       ========================================================================== -->
     <header class="header" id="header">
       <div class="container nav-wrapper">
-        <!-- CUSTOMIZE: Logo & Name -->
-        <a href="#beranda" class="logo"> AURA <span>&</span> GLOW </a>
+        <a href="#beranda" class="logo" aria-label="Kalaia Atelier Beranda">
+          <img
+            src="img/Logo.jpg"
+            alt=""
+            width="38"
+            height="38"
+            class="logo-mark"
+            aria-hidden="true"
+          />
+          <span>KALAIA <em>Atelier</em></span>
+        </a>
 
-        <!-- Navigation Links -->
-        <nav class="nav-links" id="nav-links">
+        <nav class="nav-links" id="nav-links" aria-label="Navigasi Utama">
           <a href="#beranda" class="nav-link active">Beranda</a>
           <a href="#tentang" class="nav-link">Tentang</a>
-          <a href="#layanan" class="nav-link">Layanan & Treatment</a>
-          <a href="#galeri" class="nav-link">Galeri Spa</a>
-          <a href="#lokasi" class="nav-link">Lokasi & Konsultasi</a>
+          <a href="#layanan" class="nav-link">Layanan</a>
+          <a href="#galeri" class="nav-link">Galeri</a>
+          <a href="#ulasan" class="nav-link">Ulasan</a>
+          <a href="#lokasi" class="nav-link">Lokasi</a>
           <a
-            href="https://wa.me/6281234567890?text=Halo%20Aura%20%26%20Glow,%20saya%20ingin%20reservasi%20jadwal%20facial%20treatment"
+            href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20melakukan%20reservasi%20perawatan."
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn-primary nav-cta-mobile"
           >
-            Reservasi Treatment
+            Reservasi Sekarang
           </a>
         </nav>
 
-        <div class="nav-cta">
-          <!-- CUSTOMIZE: WhatsApp Reservation Number (Format: 6281234567890) -->
+        <div class="nav-actions">
           <a
-            href="https://wa.me/6281234567890?text=Halo%20Aura%20%26%20Glow,%20saya%20ingin%20reservasi%20jadwal%20facial%20treatment"
+            href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20melakukan%20reservasi%20perawatan."
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn-primary nav-cta-desktop"
           >
-            <span>Reservasi Treatment</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            Reservasi
           </a>
 
-          <!-- Mobile Menu Hamburger Button -->
           <button
+            type="button"
             class="mobile-toggle"
             id="mobile-toggle"
-            aria-label="Toggle Menu Navigation"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="nav-links"
           >
             <span></span>
             <span></span>
@@ -98,471 +96,614 @@
     </header>
 
     <main>
-      <!-- ==========================================================================
-           2. HERO SECTION
-           ========================================================================== -->
+      <!-- HERO SECTION -->
       <section class="hero" id="beranda">
-        <div class="hero-bg-glow"></div>
         <div class="container hero-grid">
           <div class="hero-content">
-            <!-- CUSTOMIZE: Hero Tagline & Heading -->
-            <div class="hero-tagline-wrapper">
-              <span class="hero-tagline">🌸 Natural & Organic Skincare</span>
-            </div>
             <h1 class="hero-title">
-              Pancarkan <span>Kilau Alami</span> & Pesona Kulit Sehat
+              Ruang tenang untuk merawat <span>kulit, rambut,</span> dan ritme
+              diri Anda.
             </h1>
             <p class="hero-desc">
-              Nikmati sensasi perawatan facial eksklusif, hidrasi mendalam, dan 
-              terapi kecantikan holistik dengan sentuhan bahan organik bersertifikasi.
+              Kalaia Atelier menghadirkan layanan salon kecantikan lengkap di
+              Kemang, mulai dari facial restoratif, perawatan kulit kepala,
+              hingga relaksasi tubuh di ruang privat yang nyaman.
             </p>
-            <div class="hero-btns">
-              <a href="#layanan" class="btn btn-primary">
-                <span>Lihat Treatment</span>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-              </a>
-              <a href="#lokasi" class="btn btn-outline">Lokasi & Jam Buka</a>
+            <div class="hero-actions">
+              <a href="#layanan" class="btn btn-primary">Lihat Menu Layanan</a>
+              <a href="#lokasi" class="btn btn-outline">Lokasi &amp; Jam Buka</a>
+            </div>
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <span class="meta-label">Lokasi</span>
+                <span class="meta-value">Kemang Raya, Jakarta Selatan</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="meta-label">Jam Layanan</span>
+                <span class="meta-value">Selasa - Minggu, 09.00 - 20.00 WIB</span>
+              </div>
             </div>
           </div>
 
-          <div class="hero-image-wrapper">
-            <div class="hero-aura-circle"></div>
-            <div class="hero-card rounded-full-card">
-              <!-- CUSTOMIZE: Hero Card Image - Rounded Full -->
+          <div class="hero-visual">
+            <div class="hero-arch-frame">
               <img
-                src="img/LogoSkinCare.jpg"
-                alt="Aura Glow Skincare & Facial Beauty Clinic"
-                class="hero-img-rounded"
-                loading="eager"
+                src="img/kalaia-lounge.jpg"
+                alt="Interior ruang utama Kalaia Atelier Beauty Salon"
+                width="640"
+                height="800"
+                fetchpriority="high"
+                class="hero-main-img"
               />
             </div>
-            <div class="hero-badge">
-              <div class="hero-badge-icon">✨</div>
-              <div class="hero-badge-text">
-                <strong>Certified Dermatologist</strong>
-                <span>100% Organic & Clinically Tested</span>
+            <div class="hero-inset-card">
+              <img
+                src="img/kalaia-products.jpg"
+                alt="Produk perawatan botani yang digunakan di Kalaia Atelier"
+                width="200"
+                height="200"
+              />
+              <div class="hero-inset-text">
+                <strong>Formula Terkurasi</strong>
+                <span>Aman untuk kulit sensitif</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ==========================================================================
-           3. ABOUT / STORY SECTION
-           ========================================================================== -->
-      <section class="section-padding" id="tentang">
+      <!-- ABOUT / PHILOSOPHY SECTION -->
+      <section class="section-plum about-section" id="tentang">
         <div class="container about-grid">
-          <div class="about-image">
-            <!-- CUSTOMIZE: About Image (Kept intact) -->
-            <img
-              src="img/About.jpg"
-              alt="Interior Klinik Skincare & Ruang Treatment Elegan"
-              loading="lazy"
-            />
+          <div class="about-media">
+            <div class="about-img-wrap">
+              <img
+                src="img/kalaia-facial-room.jpg"
+                alt="Ruang perawatan privat Kalaia Atelier"
+                width="600"
+                height="720"
+                loading="lazy"
+              />
+            </div>
           </div>
 
           <div class="about-content">
-            <span class="section-subtitle">Filosofi Kecantikan</span>
-            <!-- CUSTOMIZE: About Title & Description -->
-            <h2 class="section-title">
-              Sentuhan Alami untuk Kesehatan Kulit Sempurna
+            <p class="section-kicker light">Tentang Kalaia Atelier</p>
+            <h2 class="section-title light">
+              Perawatan terarah tanpa rasa terburu-buru.
             </h2>
-            <p class="section-desc">
-              Aura & Glow dirancang sebagai oase ketenangan dan perawatan kulit terbaik. 
-              Kami memadukan bahan organik bersertifikat dengan teknologi estetika modern 
-              untuk memberikan kilau sehat yang memancar secara alami.
+            <p class="section-desc light">
+              Setiap sesi dimulai dari pemeriksaan kondisi kulit atau rambut
+              secara singkat agar produk dan teknik yang dipilih benar-benar
+              sesuai kebutuhan Anda hari itu.
             </p>
 
-            <div class="about-features">
-              <div class="feature-card">
-                <span class="feature-icon">✨</span>
-                <h3 class="feature-title">Formula Organik</h3>
-                <p class="feature-desc">
-                  Bebas bahan kimia berbahaya, aman untuk semua tipe kulit termasuk kulit sensitif.
-                </p>
+            <div class="pillars-list">
+              <div class="pillar-row">
+                <span class="pillar-num">01</span>
+                <div>
+                  <h3 class="pillar-title">Ruang Perawatan Privat</h3>
+                  <p class="pillar-desc">
+                    Kabin terpisah dengan pencahayaan hangat dan sanitasi alat
+                    setiap kali pergantian tamu.
+                  </p>
+                </div>
               </div>
-              <div class="feature-card">
-                <span class="feature-icon">🌿</span>
-                <h3 class="feature-title">Therapeutic Care</h3>
-                <p class="feature-desc">
-                  Kombinasi pemijatan aromaterapi dan pembersihan mendalam untuk relaksasi total.
-                </p>
+
+              <div class="pillar-row">
+                <span class="pillar-num">02</span>
+                <div>
+                  <h3 class="pillar-title">Terapis Berpengalaman</h3>
+                  <p class="pillar-desc">
+                    Ditangani oleh estetikawan dan hair therapist terlatih yang
+                    memahami kebutuhan kulit tropis.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pillar-row">
+                <span class="pillar-num">03</span>
+                <div>
+                  <h3 class="pillar-title">Rangkaian Produk Lembut</h3>
+                  <p class="pillar-desc">
+                    Mengutamakan bahan aktif yang menenangkan skin barrier serta
+                    bebas pewangi sintetis berlebih.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ==========================================================================
-           4. HIGHLIGHT MENU / SERVICES SHOWCASE
-           ========================================================================== -->
-      <section class="section-padding menu-section" id="layanan">
+      <!-- SERVICES / MENU SECTION -->
+      <section class="section-ivory services-section" id="layanan">
         <div class="container">
-          <div class="text-center">
-            <span class="section-subtitle">Menu Treatment</span>
-            <h2 class="section-title">Perawatan Kulit Terbaik</h2>
-            <p class="section-desc">
-              Pilihan perawatan komprehensif mulai dari deep cleansing facial, 
-              hydration boost, hingga anti-aging rejuvenation.
+          <div class="services-header">
+            <div>
+              <p class="section-kicker">Menu Perawatan</p>
+              <h2 class="section-title">Layanan Salon &amp; Terapi</h2>
+            </div>
+            <p class="section-desc compact">
+              Pilih kategori di bawah untuk melihat rincian durasi dan harga
+              masing-masing perawatan.
             </p>
           </div>
 
-          <!-- Filter Tabs -->
-          <div class="menu-tabs">
-            <button class="tab-btn active" data-filter="all">
-              Semua Treatment
+          <div class="menu-tabs" role="tablist" aria-label="Filter kategori layanan">
+            <button
+              type="button"
+              class="tab-btn active"
+              role="tab"
+              aria-selected="true"
+              data-filter="all"
+            >
+              Semua Layanan
             </button>
-            <button class="tab-btn" data-filter="facial">
-              Facial & Glow
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-filter="facial"
+            >
+              Facial &amp; Glow
             </button>
-            <button class="tab-btn" data-filter="shave">Acne & Detox</button>
-            <button class="tab-btn" data-filter="treatment">
-              Anti-Aging Spa
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-filter="acne"
+            >
+              Acne &amp; Detox
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-filter="hair"
+            >
+              Hair &amp; Scalp
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-filter="body"
+            >
+              Body &amp; Spa
             </button>
           </div>
 
-          <!-- Services Cards Grid -->
-          <div class="menu-grid">
-            <!-- Service 1: Facial -->
+          <div class="menu-grid" id="menu-grid">
             <article class="menu-card" data-category="facial">
-              <div class="menu-img-wrapper">
+              <div class="menu-img-wrap">
                 <img
                   src="img/AuraFacial.jpg"
-                  alt="Aura Radiant Facial Treatment"
+                  alt="Silk Barrier Facial di Kalaia Atelier"
+                  width="400"
+                  height="280"
                   loading="lazy"
                 />
-                <span class="menu-badge">Popular</span>
+                <span class="menu-tag">Facial &amp; Glow</span>
               </div>
-              <div class="menu-content">
-                <div class="menu-header">
-                  <h3 class="menu-item-title">Aura Radiant Facial</h3>
-                  <span class="menu-item-price">Rp 250.000</span>
+              <div class="menu-body">
+                <div class="menu-top">
+                  <h3 class="menu-title">Silk Barrier Facial</h3>
+                  <span class="menu-price">Rp 285.000</span>
                 </div>
-                <p class="menu-item-desc">
-                  Facial eksfoliasi lembut, pembersihan komedo higienis, masker serum botanical, 
-                  dan pijat otot wajah untuk hasil cerah seketika.
+                <p class="menu-duration">Durasi: 75 menit</p>
+                <p class="menu-desc">
+                  Pembersihan mendalam, eksfoliasi enzim lembut, ekstraksi
+                  higienis, dan masker hidrasi untuk menjaga kelembapan kulit.
                 </p>
                 <a
-                  href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Aura%20Radiant%20Facial"
+                  href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20booking%20Silk%20Barrier%20Facial."
                   target="_blank"
-                  class="menu-card-btn"
-                  >Reservasi via WhatsApp</a
+                  rel="noopener noreferrer"
+                  class="menu-btn"
                 >
+                  Pesan Jadwal
+                </a>
               </div>
             </article>
 
-            <!-- Service 2: Acne & Detox -->
-            <article class="menu-card" data-category="shave">
-              <div class="menu-img-wrapper">
+            <article class="menu-card" data-category="acne">
+              <div class="menu-img-wrap">
                 <img
                   src="img/DeepAcne.jpg"
-                  alt="Deep Acne Clarifying Therapy"
+                  alt="Botanical Acne Detox di Kalaia Atelier"
+                  width="400"
+                  height="280"
                   loading="lazy"
                 />
-                <span class="menu-badge">Signature</span>
+                <span class="menu-tag">Acne &amp; Detox</span>
               </div>
-              <div class="menu-content">
-                <div class="menu-header">
-                  <h3 class="menu-item-title">Deep Acne Clarifying</h3>
-                  <span class="menu-item-price">Rp 300.000</span>
+              <div class="menu-body">
+                <div class="menu-top">
+                  <h3 class="menu-title">Botanical Acne Detox</h3>
+                  <span class="menu-price">Rp 320.000</span>
                 </div>
-                <p class="menu-item-desc">
-                  Terapi penanganan jerawat dengan ekstrak tea tree organik, blue-light therapy, 
-                  dan serum penenang kemerahan.
+                <p class="menu-duration">Durasi: 90 menit</p>
+                <p class="menu-desc">
+                  Terapi khusus kulit berjerawat menggunakan ekstrak tea tree,
+                  kompres penenang kemerahan, dan serum pengontrol minyak.
                 </p>
                 <a
-                  href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Deep%20Acne%20Clarifying"
+                  href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20booking%20Botanical%20Acne%20Detox."
                   target="_blank"
-                  class="menu-card-btn"
-                  >Reservasi via WhatsApp</a
+                  rel="noopener noreferrer"
+                  class="menu-btn"
                 >
+                  Pesan Jadwal
+                </a>
               </div>
             </article>
 
-            <!-- Service 4: Anti-Aging -->
-            <article class="menu-card" data-category="treatment">
-              <div class="menu-img-wrapper">
+            <article class="menu-card" data-category="facial">
+              <div class="menu-img-wrap">
                 <img
                   src="img/HydraCollagen.webp"
-                  alt="Hydra Collagen Rejuvenation Treatment"
+                  alt="Collagen Lift Infusion di Kalaia Atelier"
+                  width="400"
+                  height="280"
                   loading="lazy"
                 />
-                <span class="menu-badge">Relaxing</span>
+                <span class="menu-tag">Facial &amp; Glow</span>
               </div>
-              <div class="menu-content">
-                <div class="menu-header">
-                  <h3 class="menu-item-title">Hydra Collagen Rejuvenation</h3>
-                  <span class="menu-item-price">Rp 350.000</span>
+              <div class="menu-body">
+                <div class="menu-top">
+                  <h3 class="menu-title">Collagen Lift Infusion</h3>
+                  <span class="menu-price">Rp 420.000</span>
                 </div>
-                <p class="menu-item-desc">
-                  Perawatan hidrasi mendalam dengan infus kolagen dan peptide alami untuk 
-                  mengencangkan serta mengembalikan elastisitas kulit.
+                <p class="menu-duration">Durasi: 90 menit</p>
+                <p class="menu-desc">
+                  Perawatan anti-aging dengan infus peptida dan pijat kontur
+                  wajah untuk membantu kulit terasa lebih kenyal dan segar.
                 </p>
                 <a
-                  href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20booking%20Hydra%20Collagen%20Rejuvenation"
+                  href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20booking%20Collagen%20Lift%20Infusion."
                   target="_blank"
-                  class="menu-card-btn"
-                  >Reservasi via WhatsApp</a
+                  rel="noopener noreferrer"
+                  class="menu-btn"
                 >
+                  Pesan Jadwal
+                </a>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="hair">
+              <div class="menu-img-wrap">
+                <img
+                  src="img/Relaxing.jpg"
+                  alt="Signature Hair Spa dan Scalp Ritual"
+                  width="400"
+                  height="280"
+                  loading="lazy"
+                />
+                <span class="menu-tag">Hair &amp; Scalp</span>
+              </div>
+              <div class="menu-body">
+                <div class="menu-top">
+                  <h3 class="menu-title">Scalp &amp; Hair Spa Ritual</h3>
+                  <span class="menu-price">Rp 265.000</span>
+                </div>
+                <p class="menu-duration">Durasi: 75 menit</p>
+                <p class="menu-desc">
+                  Detoks kulit kepala, creambath menutrisi batang rambut, uap
+                  hangat, serta pijat bahu dan leher untuk melepas penat.
+                </p>
+                <a
+                  href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20booking%20Scalp%20%26%20Hair%20Spa%20Ritual."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="menu-btn"
+                >
+                  Pesan Jadwal
+                </a>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="body">
+              <div class="menu-img-wrap">
+                <img
+                  src="img/RuangPerawatan.jpg"
+                  alt="Aromatic Full Body Ritual di ruang privat"
+                  width="400"
+                  height="280"
+                  loading="lazy"
+                />
+                <span class="menu-tag">Body &amp; Spa</span>
+              </div>
+              <div class="menu-body">
+                <div class="menu-top">
+                  <h3 class="menu-title">Aromatic Body Ritual</h3>
+                  <span class="menu-price">Rp 390.000</span>
+                </div>
+                <p class="menu-duration">Durasi: 90 menit</p>
+                <p class="menu-desc">
+                  Pijat tubuh aromaterapi, scrub lembut berbahan alami, dan
+                  aplikasi body lotion hangat di ruang perawatan privat.
+                </p>
+                <a
+                  href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20booking%20Aromatic%20Body%20Ritual."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="menu-btn"
+                >
+                  Pesan Jadwal
+                </a>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="facial">
+              <div class="menu-img-wrap">
+                <img
+                  src="img/kalaia-products.jpg"
+                  alt="Paket Luminous Skin Lengkap"
+                  width="400"
+                  height="280"
+                  loading="lazy"
+                />
+                <span class="menu-tag">Facial &amp; Glow</span>
+              </div>
+              <div class="menu-body">
+                <div class="menu-top">
+                  <h3 class="menu-title">Luminous Skin Package</h3>
+                  <span class="menu-price">Rp 540.000</span>
+                </div>
+                <p class="menu-duration">Durasi: 120 menit</p>
+                <p class="menu-desc">
+                  Kombinasi Silk Barrier Facial, masker pencerah botanical,
+                  dan Scalp Ritual untuk perawatan menyeluruh dalam satu kunjungan.
+                </p>
+                <a
+                  href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20booking%20Luminous%20Skin%20Package."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="menu-btn"
+                >
+                  Pesan Jadwal
+                </a>
               </div>
             </article>
           </div>
+
+          <p class="empty-filter-state" id="empty-filter-state" hidden>
+            Belum ada layanan pada kategori ini. Pilih kategori lain untuk
+            melihat menu tersedia.
+          </p>
         </div>
       </section>
 
-      <!-- ==========================================================================
-           5. AMBIANCE / GALLERY SECTION
-           ========================================================================== -->
-      <section class="section-padding" id="galeri">
+      <!-- GALLERY SECTION -->
+      <section class="section-cream gallery-section" id="galeri">
         <div class="container">
-          <div class="text-center">
-            <span class="section-subtitle">Galeri Suasana</span>
-            <h2 class="section-title">Kenyamanan & Relaksasi Pure Spa</h2>
-            <p class="section-desc">
-              Rasakan suasana klinik spa yang tenang, elegan, bersih, dan menenangkan 
-              jiwa serta meremajakan kulit Anda.
-            </p>
+          <div class="gallery-header">
+            <p class="section-kicker">Galeri Ruang</p>
+            <h2 class="section-title">Suasana &amp; Detail Atelier</h2>
           </div>
 
           <div class="gallery-grid">
-            <!-- CUSTOMIZE: Gallery Image 1 -->
-            <div class="gallery-item">
+            <figure class="gallery-tile gallery-tile-wide">
               <img
-                src="img/RuangPerawatan.jpg"
-                alt="Ruang Perawatan Facial Privat & Mewah"
+                src="img/kalaia-facial-room.jpg"
+                alt="Kabin perawatan privat dengan pencahayaan hangat"
+                width="800"
+                height="500"
                 loading="lazy"
               />
-              <div class="gallery-overlay">
-                <h3 class="gallery-title">Private Treatment Room</h3>
-              </div>
-            </div>
+              <figcaption>Kabin Perawatan Privat</figcaption>
+            </figure>
 
-            <!-- CUSTOMIZE: Gallery Image 2 -->
-            <div class="gallery-item">
+            <figure class="gallery-tile">
               <img
-                src="img/About.jpg"
-                alt="Lounge Relaksasi Spa & Teh Herbal Alami"
+                src="img/kalaia-lounge.jpg"
+                alt="Area resepsionis dan lounge tunggu tamu"
+                width="480"
+                height="500"
                 loading="lazy"
               />
-              <div class="gallery-overlay">
-                <h3 class="gallery-title">Relaxing Herbal Lounge</h3>
-              </div>
-            </div>
+              <figcaption>Lounge &amp; Area Tunggu</figcaption>
+            </figure>
 
-            <!-- CUSTOMIZE: Gallery Image 3 -->
-            <div class="gallery-item">
+            <figure class="gallery-tile">
               <img
-                src="img/OrganicSkincareProduct.jpg"
-                alt="Rangkaian Produk Skincare Organik & Serum Botanical"
+                src="img/kalaia-products.jpg"
+                alt="Koleksi serum dan minyak botani"
+                width="480"
+                height="400"
                 loading="lazy"
               />
-              <div class="gallery-overlay">
-                <h3 class="gallery-title">Organic Skincare Products</h3>
-              </div>
-            </div>
+              <figcaption>Koleksi Serum Botani</figcaption>
+            </figure>
+
+            <figure class="gallery-tile">
+              <img
+                src="img/Relaxing.jpg"
+                alt="Sesi relaksasi rambut dan wajah"
+                width="480"
+                height="400"
+                loading="lazy"
+              />
+              <figcaption>Sesi Relaksasi Terapis</figcaption>
+            </figure>
+
+            <figure class="gallery-tile">
+              <img
+                src="img/Logo.jpg"
+                alt="Identitas kemasan perawatan Kalaia Atelier"
+                width="480"
+                height="400"
+                loading="lazy"
+              />
+              <figcaption>Produk Perawatan Harian</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
-      <!-- ==========================================================================
-           6. SOCIAL PROOF / REVIEWS SECTION
-           ========================================================================== -->
-      <section class="section-padding reviews-section">
+      <!-- REVIEWS / TESTIMONIALS SECTION -->
+      <section class="section-ivory reviews-section" id="ulasan">
         <div class="container">
-          <div class="text-center">
-            <span class="section-subtitle">Testimoni Pelanggan</span>
-            <h2 class="section-title">Apa Kata Mereka?</h2>
-            <p class="section-desc">
-              Pengalaman nyata para pelanggan yang telah merasakan perubahan positif 
-              dan kesehatan kulit bersama Aura & Glow.
-            </p>
+          <div class="reviews-header">
+            <p class="section-kicker">Ulasan Tamu</p>
+            <h2 class="section-title">Cerita dari Pengunjung Kami</h2>
           </div>
 
           <div class="reviews-grid">
-            <!-- CUSTOMIZE: Testimonial 1 -->
-            <div class="review-card">
-              <div>
-                <div class="review-stars">★★★★★</div>
-                <p class="review-text">
-                  "Treatment Aura Radiant Facial beneran bikin kulit kenyal dan makin glowing!
-                  Tempatnya sangat nyaman, bersih, dan terapisnya ramah banget."
-                </p>
-              </div>
-              <div class="review-author">
-                <div class="author-avatar">S</div>
-                <div class="author-info">
-                  <h4>Siti Sarah</h4>
-                  <span>Content Creator</span>
+            <blockquote class="review-card">
+              <p class="review-quote">
+                "Ambil paket Silk Barrier Facial saat kulit lagi kering setelah
+                perjalanan kerja. Keluar dari ruang perawatan kulit terasa lebih
+                tenang dan lembap, tidak perih sama sekali."
+              </p>
+              <footer class="review-footer">
+                <span class="review-avatar" aria-hidden="true">N</span>
+                <div>
+                  <strong>Nadya Kusuma</strong>
+                  <span>Arsitek Interior, Jakarta</span>
                 </div>
-              </div>
-            </div>
+              </footer>
+            </blockquote>
 
-            <!-- CUSTOMIZE: Testimonial 2 -->
-            <div class="review-card">
-              <div>
-                <div class="review-stars">★★★★★</div>
-                <p class="review-text">
-                  "Masalah jerawat hilang berkat Deep Acne Clarifying. Produk yang dipakai terasa adem
-                  dan tidak membuat kulit iritasi sama sekali!"
-                </p>
-              </div>
-              <div class="review-author">
-                <div class="author-avatar">A</div>
-                <div class="author-info">
-                  <h4>Amanda Anindya</h4>
-                  <span>Professional Model</span>
+            <blockquote class="review-card">
+              <p class="review-quote">
+                "Paling suka karena ruangannya privat dan tidak bising. Terapisnya
+                menjelaskan tahap perawatan sebelum mulai, jadi saya tahu produk
+                apa yang dipakai di kulit wajah."
+              </p>
+              <footer class="review-footer">
+                <span class="review-avatar" aria-hidden="true">R</span>
+                <div>
+                  <strong>Rina Pratama</strong>
+                  <span>Brand Strategist, Kemang</span>
                 </div>
-              </div>
-            </div>
+              </footer>
+            </blockquote>
 
-            <!-- CUSTOMIZE: Testimonial 3 -->
-            <div class="review-card">
-              <div>
-                <div class="review-stars">★★★★★</div>
-                <p class="review-text">
-                  "Tempat favorit buat me-time setelah sepekan kerja. Suasana spa-nya menenangkan
-                  dan hasil perawatannya terlihat alami."
-                </p>
-              </div>
-              <div class="review-author">
-                <div class="author-avatar">D</div>
-                <div class="author-info">
-                  <h4>Dian Sastrowardoyo</h4>
-                  <span>Kreator & Entrepreneur</span>
+            <blockquote class="review-card">
+              <p class="review-quote">
+                "Scalp &amp; Hair Spa Ritual di sini jadi agenda bulanan saya.
+                Pijat bahunya pas, aroma produknya lembut, dan rambut terasa
+                jauh lebih ringan setelah dibilas."
+              </p>
+              <footer class="review-footer">
+                <span class="review-avatar" aria-hidden="true">T</span>
+                <div>
+                  <strong>Tania Wibowo</strong>
+                  <span>Dosen, Jakarta Selatan</span>
                 </div>
-              </div>
-            </div>
+              </footer>
+            </blockquote>
           </div>
         </div>
       </section>
 
-      <!-- ==========================================================================
-           7. LOCATION, HOURS & WHATSAPP CTA
-           ========================================================================== -->
-      <section class="section-padding" id="lokasi">
+      <!-- LOCATION & HOURS SECTION -->
+      <section class="section-cream location-section" id="lokasi">
         <div class="container">
-          <div class="text-center">
-            <span class="section-subtitle">Kunjungi Kami</span>
-            <h2 class="section-title">Lokasi & Jam Operasional Klinik</h2>
-            <p class="section-desc">
-              Lakukan reservasi jadwal terlebih dahulu untuk menikmati pengalaman 
-              perawatan eksklusif tanpa harus mengantre.
-            </p>
-          </div>
+          <div class="location-card location-card-wide">
+            <div class="location-intro">
+              <p class="section-kicker">Kunjungi Kami</p>
+              <h2 class="section-title">Lokasi &amp; Reservasi</h2>
+              <p class="section-desc compact">
+                Disarankan melakukan reservasi minimal satu hari sebelumnya agar
+                mendapatkan jadwal dan ruang privat pilihan Anda.
+              </p>
+              <a
+                href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20tanya%20ketersediaan%20jadwal."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary location-cta"
+              >
+                Hubungi via WhatsApp
+              </a>
+            </div>
 
-          <div class="location-grid">
-            <div class="info-card">
-              <div class="info-block">
-                <!-- CUSTOMIZE: Address -->
-                <div class="info-label">📍 Alamat Klinik & Spa</div>
-                <p style="font-size: 1.05rem; font-weight: 600">
-                  Jl. Senopati No. 45, Kebayoran Baru, Jakarta Selatan, 12190
+            <div class="location-details">
+              <div class="info-group">
+                <h3 class="info-heading">Alamat</h3>
+                <p>
+                  Jl. Kemang Raya No. 78B, Bangka, Mampang Prapatan, Jakarta
+                  Selatan 12730
                 </p>
               </div>
 
-              <div class="info-block">
-                <!-- CUSTOMIZE: Opening Hours -->
-                <div class="info-label">⏰ Jam Operasional</div>
-                <div class="hours-list">
-                  <div class="hours-row">
-                    <span class="hours-day">Senin - Jumat</span>
-                    <span class="hours-time">09:00 - 20:00 WIB</span>
+              <div class="info-group">
+                <h3 class="info-heading">Jam Operasional</h3>
+                <dl class="hours-list">
+                  <div>
+                    <dt>Selasa - Jumat</dt>
+                    <dd>09.00 - 20.00 WIB</dd>
                   </div>
-                  <div class="hours-row">
-                    <span class="hours-day">Sabtu - Minggu</span>
-                    <span class="hours-time">08:00 - 21:00 WIB</span>
+                  <div>
+                    <dt>Sabtu - Minggu</dt>
+                    <dd>09.00 - 21.00 WIB</dd>
                   </div>
-                </div>
+                  <div>
+                    <dt>Senin</dt>
+                    <dd>Tutup (Sanitasi Rutin)</dd>
+                  </div>
+                </dl>
               </div>
 
-              <div class="info-block" style="margin-top: 32px">
-                <!-- CUSTOMIZE: WhatsApp Reservation Link -->
-                <a
-                  href="https://wa.me/6281234567890?text=Halo%20Aura%20%26%20Glow,%20saya%20ingin%20konsultasi%20dan%20reservasi"
-                  target="_blank"
-                  class="btn btn-gold"
-                  style="width: 100%"
-                >
-                  💬 Reservasi Jadwal via WhatsApp
-                </a>
+              <div class="info-group">
+                <h3 class="info-heading">Kontak</h3>
+                <p>WhatsApp: +62 812-8800-4521</p>
+                <p>Email: hello@kalaiaatelier.id</p>
               </div>
-            </div>
-
-            <!-- CUSTOMIZE: Embedded Google Maps Iframe -->
-            <div class="map-wrapper">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.275820464627!2d106.8058145!3d-6.2303045!2m3!1f0!0!f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f143714b7e0b%3A0xd6e5d80dcfb6fa91!2sJl.%20Senopati%2C%20Kebayoran%20Baru%2C%20Jakarta%20Selatan!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Google Maps Location"
-              >
-              </iframe>
             </div>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- FLOATING WHATSAPP BUTTON -->
     <a
-      href="https://wa.me/6281234567890?text=Halo%20Aura%20%26%20Glow,%20saya%20ingin%20bertanya%20mengenai%20treatment"
+      href="https://wa.me/6281288004521?text=Halo%20Kalaia%20Atelier,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan."
       target="_blank"
+      rel="noopener noreferrer"
       class="whatsapp-float"
-      aria-label="Contact via WhatsApp"
+      aria-label="Konsultasi melalui WhatsApp"
     >
-      <svg viewBox="0 0 32 32">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
         <path
           d="M16 2A13 13 0 0 0 4.69 21.25L3 27.5l6.45-1.65A13 13 0 1 0 16 2zm0 23.8a10.74 10.74 0 0 1-5.48-1.5l-.39-.23-4.08 1.04 1.06-3.97-.26-.41A10.8 10.8 0 1 1 16 25.8zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.05s-.51-.16-.73.16-.84 1.05-1.03 1.27-.38.24-.7.08a8.87 8.87 0 0 1-2.61-1.61 9.8 9.8 0 0 1-1.81-2.25c-.19-.32 0-.49.15-.65s.32-.38.48-.57.21-.32.32-.53.05-.38-.03-.54-.73-1.75-1-2.4c-.26-.63-.53-.54-.73-.55h-.62a1.2 1.2 0 0 0-.87.4 3.65 3.65 0 0 0-1.14 2.71 6.36 6.36 0 0 0 1.33 3.37 14.53 14.53 0 0 0 5.56 4.9 18.66 18.66 0 0 0 1.86.69 4.46 4.46 0 0 0 2.05.13 3.34 3.34 0 0 0 2.19-1.54 2.72 2.72 0 0 0 .19-1.54c-.08-.16-.3-.24-.62-.4z"
         />
       </svg>
     </a>
 
-    <!-- ==========================================================================
-       8. FOOTER
-       ========================================================================== -->
     <footer class="footer">
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <a href="#beranda" class="logo">AURA <span>&</span> GLOW</a>
+            <a href="#beranda" class="logo footer-logo">
+              <img
+                src="img/Logo.jpg"
+                alt=""
+                width="42"
+                height="42"
+                class="logo-mark"
+                aria-hidden="true"
+              />
+              <span>KALAIA <em>Atelier</em></span>
+            </a>
             <p class="footer-desc">
-              Organic Skincare & Beauty Clinic eksklusif yang memadukan keindahan alami 
-              dengan kenyamanan dan teknologi perawatan terbaik.
+              Salon kecantikan dan ruang perawatan privat di Kemang, Jakarta
+              Selatan untuk wajah, rambut, dan tubuh.
             </p>
-          </div>
-
-          <div>
-            <h4 class="footer-title">Navigasi</h4>
-            <div class="footer-links">
-              <a href="#beranda">Beranda</a>
-              <a href="#tentang">Tentang Kami</a>
-              <a href="#layanan">Layanan & Treatment</a>
-              <a href="#galeri">Galeri Spa</a>
-              <a href="#lokasi">Lokasi & Konsultasi</a>
-            </div>
-          </div>
-
-          <div>
-            <h4 class="footer-title">Sosial Media</h4>
-            <div class="social-icons">
+            <div class="footer-social">
               <a
                 href="https://instagram.com"
                 target="_blank"
-                class="social-btn"
-                aria-label="Instagram"
+                rel="noopener noreferrer"
+                aria-label="Instagram Kalaia Atelier"
+                class="social-link"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                   <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
@@ -571,42 +712,22 @@
               <a
                 href="https://facebook.com"
                 target="_blank"
-                class="social-btn"
-                aria-label="Facebook"
+                rel="noopener noreferrer"
+                aria-label="Facebook Kalaia Atelier"
+                class="social-link"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
-                  />
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
                 </svg>
               </a>
               <a
                 href="https://tiktok.com"
                 target="_blank"
-                class="social-btn"
-                aria-label="TikTok"
+                rel="noopener noreferrer"
+                aria-label="TikTok Kalaia Atelier"
+                class="social-link"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
                 </svg>
               </a>
@@ -614,28 +735,62 @@
           </div>
 
           <div>
-            <h4 class="footer-title">Kontak</h4>
-            <p
-              style="
-                font-size: 0.9rem;
-                color: rgba(255, 255, 255, 0.7);
-                line-height: 1.8;
-              "
-            >
-              Email: hello@auraglow.id<br />
-              WhatsApp: +62 812-3456-7890
+            <h4 class="footer-heading">Navigasi</h4>
+            <ul class="footer-links">
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#tentang">Tentang Kami</a></li>
+              <li><a href="#layanan">Menu Layanan</a></li>
+              <li><a href="#galeri">Galeri Ruang</a></li>
+              <li><a href="#ulasan">Ulasan Tamu</a></li>
+              <li><a href="#lokasi">Lokasi &amp; Jam Buka</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Layanan Populer</h4>
+            <ul class="footer-links">
+              <li><a href="#layanan">Silk Barrier Facial</a></li>
+              <li><a href="#layanan">Botanical Acne Detox</a></li>
+              <li><a href="#layanan">Collagen Lift Infusion</a></li>
+              <li><a href="#layanan">Scalp &amp; Hair Spa Ritual</a></li>
+              <li><a href="#layanan">Aromatic Body Ritual</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Kontak &amp; Jam Buka</h4>
+            <p class="footer-contact">
+              Jl. Kemang Raya No. 78B, Jakarta Selatan 12730<br />
+              Selasa - Jumat: 09.00 - 20.00 WIB<br />
+              Sabtu - Minggu: 09.00 - 21.00 WIB<br />
+              Senin: Tutup (Sanitasi Rutin)<br />
+              WhatsApp: +62 812-8800-4521<br />
+              Email: hello@kalaiaatelier.id
             </p>
           </div>
         </div>
 
+        <div class="footer-map-wrap">
+          <div class="map-frame footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.088435978102!2d106.8141547!3d-6.2520714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f17a34b60e67%3A0x4a49dc4a1a1f78c!2sJl.%20Kemang%20Raya%2C%20Jakarta%20Selatan!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              width="1200"
+              height="280"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Peta lokasi Kalaia Atelier di Kemang Raya, Jakarta Selatan"
+            ></iframe>
+          </div>
+        </div>
+
         <div class="footer-bottom">
-          <p>&copy; 2026 Aura & Glow Spa Clinic. Hak Cipta Dilindungi.</p>
-          <p>Designed with Organic Skincare & Aesthetic Elegance</p>
+          <p>&copy; 2026 Kalaia Atelier. Hak Cipta Dilindungi.</p>
+          <p>Beauty Salon, Hair &amp; Skin Sanctuary</p>
         </div>
       </div>
     </footer>
 
-    <!-- External JavaScript File -->
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
